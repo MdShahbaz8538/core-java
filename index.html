@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TheBlog - Stories That Matter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ========================
+         NAVBAR
+         ======================== -->
+    <nav class="navbar">
+        <div class="nav-left">
+            <div class="logo">The<span>Blog</span></div>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#featured">Featured</a></li>
+            <li><a href="#latest">Latest</a></li>
+            <li><a href="#categories">Categories</a></li>
+            <li><a href="#about">About</a></li>
+        </ul>
+        <div class="nav-right">
+            <a href="#newsletter" class="nav-btn">Subscribe</a>
+        </div>
+    </nav>
+
+    <!-- ========================
+         HERO / FEATURED ARTICLE
+         ======================== -->
+    <section class="hero" id="home">
+        <img src="https://picsum.photos/id/0/1600/600" alt="AI Technology" class="hero-bg-image">
+        <div class="hero-overlay">
+            <div class="hero-content">
+                <span class="hero-category">Technology</span>
+                <h1>The Future of Artificial Intelligence in Everyday Life</h1>
+                <p class="hero-excerpt">How AI is quietly transforming the way we work, communicate, and make decisions — and what it means for the next decade.</p>
+                <div class="hero-meta">
+                    <div class="author-badge">
+                        <div class="author-avatar av-blue">SA</div>
+                        <span class="author-name"> Shahbaz Alam</span>
+                    </div>
+                    <span class="meta-dot">&#8226;</span>
+                    <span class="meta-date">Jan 15, 2025</span>
+                    <span class="meta-dot">&#8226;</span>
+                    <span class="meta-read">8 min read</span>
+                </div>
+                <a href="#" class="btn-read">Read Article</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================
+         CATEGORIES BAR
+         ======================== -->
+    <section class="categories-bar" id="categories">
+        <div class="categories-container">
+            <a href="#" class="category-chip active">All</a>
+            <a href="#" class="category-chip">Technology</a>
+            <a href="#" class="category-chip">Design</a>
+            <a href="#" class="category-chip">Business</a>
+            <a href="#" class="category-chip">Lifestyle</a>
+            <a href="#" class="category-chip">Science</a>
+            <a href="#" class="category-chip">Health</a>
+            <a href="#" class="category-chip">Travel</a>
+        </div>
+    </section>
+
+    <!-- ========================
+         FEATURED POSTS (3 CARDS)
+         ======================== -->
+    <section class="featured-section" id="featured">
+        <div class="section-header">
+            <h2>Featured Posts</h2>
+            <p class="section-subtitle">Hand-picked stories you shouldn't miss</p>
+        </div>
+        <div class="featured-container">
+
+            <!-- Featured Card 1 -->
+            <div class="featured-card">
+                <div class="card-image">
+                    <img src="https://picsum.photos/id/180/400/250" alt="Web Design">
+                    <span class="card-category">Design</span>
+                </div>
+                <div class="card-content">
+                    <h3><a href="#">Why Minimalism Is Taking Over Modern Web Design</a></h3>
+                    <p>Less is more — how top designers are stripping away clutter to create beautiful, functional interfaces that users love.</p>
+                    <div class="card-meta">
+                        <div class="meta-author">
+                            <div class="author-avatar av-pink">SM</div>
+                            <span>Sarah Miller</span>
+                        </div>
+                        <span class="meta-date">Jan 12, 2025</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Featured Card 2 -->
+            <div class="featured-card">
+                <div class="card-image">
+                    <img src="https://picsum.photos/id/60/400/250" alt="Remote Work">
+                    <span class="card-category">Business</span>
+                </div>
+                <div class="card-content">
+                    <h3><a href="#">Remote Work in 2025: What Companies Are Getting Wrong</a></h3>
+                    <p>The return-to-office debate rages on, but the data tells a different story about productivity and employee satisfaction.</p>
+                    <div class="card-meta">
+                        <div class="meta-author">
+                            <div class="author-avatar av-green">JT</div>
+                            <span>James Taylor</span>
+                        </div>
+                        <span class="meta-date">Jan 10, 2025</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Featured Card 3 -->
+            <div class="featured-card">
+                <div class="card-image">
+                    <img src="https://picsum.photos/id/1002/400/250" alt="Deep Sea">
+                    <span class="card-category">Science</span>
+                </div>
+                <div class="card-content">
+                    <h3><a href="#">The Ocean's Hidden World: Deep Sea Discoveries of 2024</a></h3>
+                    <p>Researchers uncovered dozens of new species last year in the deepest parts of our oceans. Here's what we learned.</p>
+                    <div class="card-meta">
+                        <div class="meta-author">
+                            <div class="author-avatar av-orange">LR</div>
+                            <span>Lisa Rodriguez</span>
+                        </div>
+                        <span class="meta-date">Jan 8, 2025</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ========================
+         LATEST POSTS + SIDEBAR
+         ======================== -->
+    <section class="latest-section" id="latest">
+        <div class="latest-container">
+
+            <!-- Main Content (Posts) -->
+            <div class="posts-main">
+                <h2 class="posts-heading">Latest Articles</h2>
+
+                <!-- Post 1 -->
+                <div class="post-row">
+                    <img src="https://picsum.photos/id/2/300/200" alt="No Code Apps" class="post-thumbnail">
+                    <div class="post-info">
+                        <span class="post-category cat-tech">Technology</span>
+                        <h3><a href="#">Building Your First App Without Writing Code</a></h3>
+                        <p>No-code platforms are making it possible for anyone to build functional apps. We tested the top 5 tools to see which delivers.</p>
+                        <div class="post-meta">
+                            <span class="post-author">By Alex Kumar</span>
+                            <span class="post-date">Jan 14, 2025</span>
+                            <span class="post-read">5 min read</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Post 2 -->
+                <div class="post-row">
+                    <img src="https://picsum.photos/id/225/300/200" alt="Morning Routine" class="post-thumbnail">
+                    <div class="post-info">
+                        <span class="post-category cat-lifestyle">Lifestyle</span>
+                        <h3><a href="#">Morning Routines of Successful Entrepreneurs</a></h3>
+                            <p>We interviewed 20 founders about their morning habits. The patterns might surprise you — it's not about waking up at 5 AM.</p>
+                        <div class="post-meta">
+                            <span class="post-author">By Nina Patel</span>
+                            <span class="post-date">Jan 13, 2025</span>
+                            <span class="post-read">6 min read</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Post 3 -->
+                <div class="post-row">
+                    <img src="https://picsum.photos/id/305/300/200" alt="Sleep Science" class="post-thumbnail">
+                    <div class="post-info">
+                        <span class="post-category cat-health">Health</span>
+                        <h3><a href="#">The Science Behind Sleep and Productivity</a></h3>
+                        <p>New research reveals exactly how much sleep you need for peak cognitive performance — and why naps actually work.</p>
+                        <div class="post-meta">
+                            <span class="post-author">By Dr. Emily Chen</span>
+                            <span class="post-date">Jan 11, 2025</span>
+                            <span class="post-read">7 min read</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Post 4 -->
+                <div class="post-row">
+                    <img src="https://picsum.photos/id/28/300/200" alt="Southeast Asia" class="post-thumbnail">
+                    <div class="post-info">
+                        <span class="post-category cat-travel">Travel</span>
+                        <h3><a href="#">10 Hidden Gems in Southeast Asia You Haven't Heard Of</a></h3>
+                        <p>Forget the tourist traps. These lesser-known destinations offer incredible experiences without the crowds.</p>
+                        <div class="post-meta">
+                            <span class="post-author">By Marco Silva</span>
+                            <span class="post-date">Jan 9, 2025</span>
+                            <span class="post-read">9 min read</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Post 5 -->
+                <div class="post-row">
+                    <img src="https://picsum.photos/id/36/300/200" alt="Color Theory" class="post-thumbnail">
+                    <div class="post-info">
+                        <span class="post-category cat-design">Design</span>
+                        <h3><a href="#">Color Theory for Beginners: A Practical Guide</a></h3>
+                        <p>Understanding color isn't just for artists. Learn the fundamentals that every designer and developer should know.</p>
+                        <div class="post-meta">
+                            <span class="post-author">By Sarah Miller</span>
+                            <span class="post-date">Jan 7, 2025</span>
+                            <span class="post-read">4 min read</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Sidebar -->
+            <aside class="sidebar">
+
+                <!-- Popular Posts -->
+                <div class="sidebar-widget">
+                    <h3 class="widget-title">Popular Posts</h3>
+                    <div class="popular-post">
+                        <span class="popular-number">01</span>
+                        <div class="popular-info">
+                            <a href="#">Why JavaScript Still Dominates in 2025</a>
+                            <span class="popular-date">Dec 28, 2024</span>
+                        </div>
+                    </div>
+                    <div class="popular-post">
+                        <span class="popular-number">02</span>
+                        <div class="popular-info">
+                            <a href="#">The Complete Guide to CSS Flexbox</a>
+                            <span class="popular-date">Dec 22, 2024</span>
+                        </div>
+                    </div>
+                    <div class="popular-post">
+                        <span class="popular-number">03</span>
+                        <div class="popular-info">
+                            <a href="#">How to Land Your First Developer Job</a>
+                            <span class="popular-date">Dec 18, 2024</span>
+                        </div>
+                    </div>
+                    <div class="popular-post">
+                        <span class="popular-number">04</span>
+                        <div class="popular-info">
+                            <a href="#">design Systems: Why Every Team Needs One</a>
+                            <span class="popular-date">Dec 15, 2024</span>
+                        </div>
+                    </div>
+                    <div class="popular-post">
+                        <span class="popular-number">05</span>
+                        <div class="popular-info">
+                            <a href="#">Freelancing vs Full-Time: A Honest Comparison</a>
+                            <span class="popular-date">Dec 10, 2024</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tags -->
+                <div class="sidebar-widget">
+                    <h3 class="widget-title">Tags</h3>
+                    <div class="tags-container">
+                        <a href="#" class="tag">HTML</a>
+                        <a href="#" class="tag">CSS</a>
+                        <a href="#" class="tag">JavaScript</a>
+                        <a href="#" class="tag">React</a>
+                        <a href="#" class="tag">Python</a>
+                        <a href="#" class="tag">AI</a>
+                        <a href="#" class="tag">Startup</a>
+                        <a href="#" class="tag">UX</a>
+                        <a href="#" class="tag">Productivity</a>
+                        <a href="#" class="tag">Career</a>
+                    </div>
+                </div>
+
+                <!-- About Widget -->
+                <div class="sidebar-widget about-widget">
+                    <h3 class="widget-title">About TheBlog</h3>
+                    <p>We write about technology, design, business, and life. Our mission is to share stories that inform, inspire, and help you grow.</p>
+                    <div class="about-stats">
+                        <div class="about-stat">
+                            <span class="about-stat-number">500+</span>
+                            <span class="about-stat-label">Articles</span>
+                        </div>
+                        <div class="about-stat">
+                            <span class="about-stat-number">50K</span>
+                            <span class="about-stat-label">Readers</span>
+                        </div>
+                        <div class="about-stat">
+                            <span class="about-stat-number">30+</span>
+                            <span class="about-stat-label">Writers</span>
+                        </div>
+                    </div>
+                </div>
+
+            </aside>
+
+        </div>
+    </section>
+
+    <!-- ========================
+         NEWSLETTER SECTION
+         ======================== -->
+    <section class="newsletter-section" id="newsletter">
+        <div class="newsletter-container">
+            <div class="newsletter-text">
+                <h2>Stay In The Loop</h2>
+                <p>Get the best articles delivered straight to your inbox every week. No spam, unsubscribe anytime.</p>
+            </div>
+            <div class="newsletter-form">
+                <input type="email" placeholder="Enter your email address">
+                <button class="btn-subscribe">Subscribe</button>
+            </div>
+            <div class="newsletter-trust">
+                <span>&#10003; Free forever</span>
+                <span>&#10003; Weekly digest</span>
+                <span>&#10003; 50,000+ subscribers</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================
+         AUTHORS / TEAM SECTION
+         ======================== -->
+    <section class="authors-section" id="about">
+        <div class="section-header">
+            <h2>Meet Our Writers</h2>
+            <p class="section-subtitle">The talented people behind the stories you love</p>
+        </div>
+        <div class="authors-container">
+            <div class="author-card">
+                <div class="author-photo photo-1">AK</div>
+                <h3>Alex Kumar</h3>
+                <p class="author-role">Tech Editor</p>
+                <p class="author-bio">Covers AI, startups, and emerging technology. Former engineer at Google with 10+ years in the tech industry.</p>
+                <div class="author-social">
+                    <a href="#">Twitter</a>
+                    <a href="#">LinkedIn</a>
+                </div>
+            </div>
+            <div class="author-card">
+                <div class="author-photo photo-2">SM</div>
+                <h3>Sarah Miller</h3>
+                <p class="author-role">Design Lead</p>
+                <p class="author-bio">Writes about UI/UX, design trends, and creative processes. Passionate about making design accessible to everyone.</p>
+                <div class="author-social">
+                    <a href="#">Twitter</a>
+                    <a href="#">Dribbble</a>
+                </div>
+            </div>
+            <div class="author-card">
+                <div class="author-photo photo-3">JT</div>
+                <h3>James Taylor</h3>
+                <p class="author-role">Business Writer</p>
+                <p class="author-bio">Explores remote work, entrepreneurship, and the future of business. Previously an editor at Forbes.</p>
+                <div class="author-social">
+                    <a href="#">Twitter</a>
+                    <a href="#">LinkedIn</a>
+                </div>
+            </div>
+            <div class="author-card">
+                <div class="author-photo photo-4">NP</div>
+                <h3>Nina Patel</h3>
+                <p class="author-role">Lifestyle Editor</p>
+                <p class="author-bio">Writes about productivity, wellness, and personal growth. Believes small habits create big changes.</p>
+                <div class="author-social">
+                    <a href="#">Twitter</a>
+                    <a href="#">Instagram</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================
+         STATS BANNER
+         ======================== -->
+    <section class="stats-banner">
+        <div class="stats-container">
+            <div class="stat-block">
+                <span class="stat-number">500+</span>
+                <span class="stat-label">Articles Published</span>
+            </div>
+            <div class="stat-block">
+                <span class="stat-number">50K+</span>
+                <span class="stat-label">Monthly Readers</span>
+            </div>
+            <div class="stat-block">
+                <span class="stat-number">30+</span>
+                <span class="stat-label">Expert Writers</span>
+            </div>
+            <div class="stat-block">
+                <span class="stat-number">8</span>
+                <span class="stat-label">Categories</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================
+         FOOTER
+         ======================== -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3 class="footer-logo">The<span>Blog</span></h3>
+                <p class="footer-about">Stories that matter. We cover technology, design, business, and life with depth and clarity.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Featured</a></li>
+                    <li><a href="#">Latest</a></li>
+                    <li><a href="#">Categories</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <ul>
+                    <li><a href="#">Technology</a></li>
+                    <li><a href="#">Design</a></li>
+                    <li><a href="#">Business</a></li>
+                    <li><a href="#">Lifestyle</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Connect</h4>
+                <ul>
+                    <li><a href="#">Twitter</a></li>
+                    <li><a href="#">LinkedIn</a></li>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">RSS Feed</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 TheBlog. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
